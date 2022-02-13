@@ -20,7 +20,7 @@ Al importar el data set a "Google Data Studio" desde Google Sheets y después de
 
 Se procedió a realizar el cambio de nombre de las variables a español, esto con el fin de trabajar cómodamente con la data, a continuación se presenta cada una de las variables con su nuevo nombre_
 
-![Variables en español](https://user-images.githubusercontent.com/99573718/153739812-a8b7637f-7a1c-4fac-97a8-3e35943f8f88.png)
+![Variables en español](https://user-images.githubusercontent.com/99573718/153739989-bfa09be1-f7d4-4e0e-aed3-fea4e1acdcec.png)
 
 Una ves realizado el cambio de nombre de variables, se procedió a realizar la limpieza en primera instancia del campo "País", para esto se implementó el siguiente script que se muestra a continuación, donde a pesar que los datos que se están trabajando son estáticos, estas líneas de código serán de gran utilidad mas adelante donde el data set se vuelva dinámico:
 
