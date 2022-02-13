@@ -5,9 +5,23 @@ Inicialmente para el perfilamiento de los datos, se extrajo la base de datos “
 
 Una vez descargada, este data set fue cargada en una hoja de google sheets con el fin de conocer y analizar los datos que se estaban trabajando para posteriormente ser importados a Google Data Studio. Uno de los objetivos principales fue limpiar las variables "city" y "country" con el fin de homogenizar los nombres de los lugares geográficos que serían presentados en el dashboard; para lograr esto; se crearon dos columnas adicionales en el dataset para conocer los valores únicos e irrepetibles por cada uno de estos campos tal como se muestra a continuación:
 
+![Paises únicos](https://user-images.githubusercontent.com/99573718/153739441-177da99d-7389-4033-98f1-d18987328d8f.png)
+
+![Ciudades únicas](https://user-images.githubusercontent.com/99573718/153739477-8c20c84f-3d7d-4e06-959c-56050b3ca331.png)
+
+De las imágenes anteriores se puede apreciar que para países hay un total de 310 valores únicos para para ciudad un total 3863 valores, en este orden de ideas estas listas fueron almacenadas en una "hoja 2" del data set con el fin de ser organizadas ascendentemente y lograr así identificar de manera ordenada los posibles valores a cada ciudad y país.
+
+Nota: es importante mencionar que se identificaron líneas en blanco en el data set, lo cual impedía una óptima manipulación de los datos, estas líneas fueron eliminadas de manera manual.
+
+## Limpieza de los datos 
+Al importar el data set a "Google Data Studio" desde Google Sheets y después de haber identificado en la extracción de los datos que el nombre de las variables estaba en inglés tal como se muestra a continuación, se decidió cambiar el nombre de las variables:
+
+![Variables data set](https://user-images.githubusercontent.com/99573718/153739724-6a08bad3-bb20-4d8b-ac73-2148bbac0fe8.png)
+
+Se procedió a realizar el cambio de nombre de las variables a español, esto con el fin de trabajar cómodamente con la data, a continuación se presenta cada una de las variables con su nuevo nombre_
+
+![Variables en español](https://user-images.githubusercontent.com/99573718/153739812-a8b7637f-7a1c-4fac-97a8-3e35943f8f88.png)
+
+Una ves realizado el cambio de nombre de variables, se procedió a realizar la limpieza en primera instancia del campo "País", para esto se implementó el siguiente script que se muestra a continuación, donde a pesar que los datos que se están trabajando son estáticos, estas líneas de código serán de gran utilidad mas adelante donde el data set se vuelva dinámico:
 
 
-
-
-
-Para trabajar cómodamente con la data, se identificó que el nombre de las 
