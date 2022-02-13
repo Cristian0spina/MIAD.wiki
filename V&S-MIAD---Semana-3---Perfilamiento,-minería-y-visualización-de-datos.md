@@ -25,3 +25,6 @@ Se procedió a realizar el cambio de nombre de las variables a español, esto co
 Una ves realizado el cambio de nombre de variables, se procedió a realizar la limpieza en primera instancia del campo "País", para esto se implementó el siguiente script que se muestra a continuación, donde a pesar que los datos que se están trabajando son estáticos, estas líneas de código serán de gran utilidad mas adelante donde el data set se vuelva dinámico:
 
 
+
+
+Es importante mencionar que la cantidad de valores únicos que habían registrados en el data set para la variable "país" era en cierto modo trabajable, pero teniendo en cuenta la limitante del tiempo para la entrega de esta actividad y debido a la cantidad de valores únicos para la variable "ciudad", se decide realizar una entrega parcial donde solo se limpiaron algunas ciudades de la data dando de esta manera protagonismo a los países, ya que serán los presentados en el mapa geográfico. El script utilizado para limpiar algunas ciudades se presenta a continuación:
