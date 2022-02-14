@@ -35,15 +35,15 @@ NOTA: Para realizar la limpieza de la variable "ciudad" se puede realizar tambi�
 
 Una vez realizado la limpieza de esta variables locativas, se procedió a crear dos variables nuevas en el data set, la primera de ellas correspondiente al salario anual en pesos colombianos de las diferentes personas, y la segunda correspondiente a las compensaciones también en pesos colombianos, los scripts utilizados para la creación de estas variables se presenta a continuación:
 
-![Script salario anual COP](https://user-images.githubusercontent.com/99573718/153792348-d9dba64d-d418-4374-9332-ae3f2fdc9138.png)
+![Script salario anual COP](https://user-images.githubusercontent.com/99573718/153795080-fee1f594-3407-4279-9b1e-b487b42e2452.png)
 
-![Script compensaciones COP](https://user-images.githubusercontent.com/99573718/153792348-d9dba64d-d418-4374-9332-ae3f2fdc9138.png)
+![Script compensaciones COP](https://user-images.githubusercontent.com/99573718/153794925-fb7130f8-0e36-4ded-a216-742fd6a463cb.png)
 
-Es importante mencionar que para identificar las diferentes dividas (monedas) presentes en el data set se obtuvieron los valores únicos de este atributo, donde se encontró la siguiente relación:
+Es importante mencionar que para identificar las diferentes divisas (monedas) presentes en el data set se obtuvieron los valores únicos de este atributo, donde se encontró la siguiente relación:
 
 ![TRM - Divisas](https://user-images.githubusercontent.com/99573718/153792725-bdb14e35-9eaa-49be-8849-c0acd0260933.png)
 
-En la tabla anterior se presenta las divisas las divisas de los diferentes países hallados en el data set, de esta manera se tomó su valor equivalente en pesos colombianos a cada una de ellas, la toma de las TRM se realizó el día 12 de Febrero del 2022.
+En la tabla anterior se presenta las divisas de los diferentes países hallados en el data set, de esta manera se tomó su valor equivalente en pesos colombianos a cada una de ellas, la toma de las TRM se realizó el día 12 de Febrero del 2022.
 
 Nota: Al aplicar el filtro "other" en la variable divisa; se observó que en la variable "divisa - otra" habían muchas mas monedas disponibles a parte de las que se relacionaron en la tabla anterior tales como: los dólares australianos, los pesos mexicanos, entre otros; además de que también se observó que esta variable también estaba sin perfilar:
 
